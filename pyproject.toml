@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "short-story-gate"
+version = "0.1.0"
+description = "中文短篇投稿前自查：字数、付费点位置、卖点可见性、注水信号、数字账本"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+short-story-gate = "short_story_gate.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["short_story_gate*"]
